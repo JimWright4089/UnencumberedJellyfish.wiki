@@ -1,4 +1,4 @@
-Put CRs here
+These are the requirements gathered from the customer.
 
 <table>
    <tr>
