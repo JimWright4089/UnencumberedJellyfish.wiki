@@ -7,7 +7,7 @@ These are the requirements gathered from the customer.
        <td>&nbsp;</td>
    </tr>
    <tr>
-       <td colspan="3">Grover **shall** be a ground based platform.</td>
+       <td colspan="3">Grover <b>shall</b> be a ground based platform.</td>
    </tr>
 </table>
 
@@ -18,7 +18,7 @@ These are the requirements gathered from the customer.
        <td>Safety</td>
    </tr>
    <tr>
-       <td colspan="3">Grover **shall** be controlled by a XBox controller when in Teleop Mode.</td>
+       <td colspan="3">Grover <b>shall</b> be controlled by a XBox controller when in Teleop Mode.</td>
    </tr>
 </table>
 
@@ -29,7 +29,7 @@ These are the requirements gathered from the customer.
        <td>&nbsp;</td>
    </tr>
    <tr>
-       <td colspan="3">Grover **shall** be able to create a map of it's environment in Map Mode by having the user drive it around with an XBox controller.</td>
+       <td colspan="3">Grover <b>shall</b> be able to create a map of it's environment in Map Mode by having the user drive it around with an XBox controller.</td>
    </tr>
 </table>
 
@@ -40,7 +40,7 @@ These are the requirements gathered from the customer.
        <td>Safety</td>
    </tr>
    <tr>
-       <td colspan="3">Grover **shall** have a Disabled Mode where all of the actuators will not move.</td>
+       <td colspan="3">Grover <b>shall</b> have a Disabled Mode where all of the actuators will not move.</td>
    </tr>
 </table>
 
